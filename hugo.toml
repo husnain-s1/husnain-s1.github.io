@@ -10,8 +10,18 @@ theme = "PaperMod"
 
   [params.homeInfoParams]
     Title = "Husnain Saghir"
-    Content = "PhD student in Chemical Engineering at the University of Bath. I model low-carbon ways to make petrochemicals, starting with ethylene.
+    Content = "PhD student in Chemical Engineering at the University of Bath. I model low-carbon ways to make petrochemicals, starting with ethylene."
 
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/husnain-s1"
+
+[menu]
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 10
+  [[menu.main]]
+    name = "Publications"
+    url = "/publications/"
+    weight = 20
