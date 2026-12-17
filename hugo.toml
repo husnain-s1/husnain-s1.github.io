@@ -4,7 +4,8 @@ title = "Husnain Saghir"
 theme = "PaperMod"
 
 [params]
-  defaultTheme = "auto"
+  defaultTheme = "light"
+  disableThemeToggle = true
   ShowReadingTime = false
   ShowShareButtons = false
 
@@ -25,3 +26,8 @@ theme = "PaperMod"
     name = "Publications"
     url = "/publications/"
     weight = 20
+
+  [[menu.main]]
+    name = "Teaching"
+    url = "/teaching/"
+    weight = 25
