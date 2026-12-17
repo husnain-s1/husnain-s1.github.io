@@ -1,0 +1,17 @@
+baseURL = "https://husnain-s1.github.io/"
+locale = "en-GB"
+title = "Husnain Saghir"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = false
+  ShowShareButtons = false
+
+  [params.homeInfoParams]
+    Title = "Husnain Saghir"
+    Content = "PhD student in Chemical Engineering at the University of Bath. I model low-carbon ways to make petrochemicals, starting with ethylene.
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/husnain-s1"
