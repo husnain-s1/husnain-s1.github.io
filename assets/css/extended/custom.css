@@ -1,13 +1,12 @@
-/* minimal, lowercase, roomy, like simonensemble.github.io */
 body {
-  text-transform: lowercase;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.75;
 }
-pre, code { text-transform: none; }
+
+/* lowercase only the menu and headings, like cory's site */
+.nav a, .logo a, h1, h2, h3 { text-transform: lowercase; }
 
 :root { --main-width: 680px; }
-
 h1, h2, h3 { font-weight: 600; }
 .profile, .home-info { margin-top: 3rem; }
 .main { padding-top: 2rem; }
