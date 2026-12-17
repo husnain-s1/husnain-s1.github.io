@@ -20,8 +20,9 @@
       <link>http://localhost:1313/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/about/</guid>
-      <description>&lt;p&gt;Write 2-3 short paragraphs here: who you are, what you work on at Bath, and your background (ARL, NUST PROSERG lab).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Contact:&lt;/strong&gt; &lt;a href=&#34;mailto:your-email@example.com&#34;&gt;your-email@example.com&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;I&amp;rsquo;m a PhD student in Chemical Engineering at the University of Bath, supervised by Dr Alfred Hill and Dr Rick Lupton. I&amp;rsquo;m from Pakistan and moved to Bath in 2026 to start the PhD.&lt;/p&gt;
+&lt;h2 id=&#34;what-i-work-on&#34;&gt;What I work on&lt;/h2&gt;
+&lt;p&gt;A big share of the chemical industry&amp;rsquo;s CO₂ comes from making a handful of basic chemicals, ethylene being the main one. My project is about how to cut that. I build process models of low-carbon production routes, especially ones that only exist at pilot or lab scale, and feed them into industry-wide material flow and life cycle assessments. The point is to estimate what a technology would do for the whole sector before anyone has built it at scale.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
