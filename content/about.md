@@ -3,7 +3,7 @@ title: "About"
 draft: false
 ---
 
-I'm a PhD student in Chemical Engineering at the University of Bath, supervised by Dr Alfred Hill and Dr Rick Lupton. I'm from Pakistan and moved to Bath in 2026 to start the PhD.
+I'm a PhD student in Chemical Engineering at the University of Bath, supervised by Dr Alfred Hill and Dr Rick Lupton. I moved to Bath in 2026 to start the PhD.
 
 ## What I work on
 
