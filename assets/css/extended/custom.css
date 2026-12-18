@@ -55,3 +55,21 @@ body { border-top: 4px solid var(--accent); }
 li::marker { color: var(--accent); }
 .profile_inner img { border: 3px solid var(--accent); }
 h2 { color: var(--accent-text); }
+
+/* homepage: profile sits at the top, research grid right under it */
+.main .profile { min-height: 0; padding: 2rem 0 0; }
+
+.research-grid { margin-top: 3rem; }
+.research-grid h2 { margin-bottom: 1.2rem; }
+.research-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem 1.5rem;
+}
+@media (max-width: 520px) { .research-cards { grid-template-columns: 1fr; } }
+
+.rcard { display: block; color: inherit; text-decoration: none; }
+.rcard img { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto 0.8rem; }
+.rc-title { display: block; font-weight: 600; text-transform: lowercase; color: var(--content); }
+.rc-text { display: block; color: var(--secondary); font-size: 13px; }
+.rcard:hover .rc-title { color: var(--accent-text); }
