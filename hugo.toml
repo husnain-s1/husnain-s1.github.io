@@ -9,9 +9,14 @@ theme = "PaperMod"
   ShowReadingTime = false
   ShowShareButtons = false
 
-  [params.homeInfoParams]
-    Title = "Husnain Saghir"
-    Content = "PhD student in Chemical Engineering at the University of Bath. I model low-carbon ways to make petrochemicals, starting with ethylene."
+[params.profileMode]
+    enabled = true
+    title = "Husnain Saghir"
+    subtitle = "PhD student in Chemical Engineering at the University of Bath. I model low-carbon ways to make petrochemicals, starting with ethylene."
+    imageUrl = "/images/DP-Website.jpeg"
+    imageWidth = 160
+    imageHeight = 160
+    imageTitle = "Husnain Saghir"
 
   [[params.socialIcons]]
     name = "github"
