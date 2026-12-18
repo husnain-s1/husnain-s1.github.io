@@ -7,19 +7,19 @@ I'm a PhD student in Chemical Engineering at the University of Bath, supervised 
 
 ## What I work on
 
-A big share of the chemical industry's CO₂ comes from making a handful of basic chemicals, ethylene being the main one. My project is about how to cut that. I build process models of low-carbon production routes, especially ones that only exist at pilot or lab scale, and feed them into industry-wide material flow and life cycle assessments. The point is to estimate what a technology would do for the whole sector before anyone has built it at scale.
+A big share of the chemical industry's CO₂ comes from making a handful of basic chemicals. My project is about how to cut that. I build process models of low-carbon production routes, especially ones that only exist at pilot or lab scale, and feed them into industry-wide material flow and life cycle assessments. The point is to estimate what a technology would do for the whole sector before anyone has built it at scale.
 
-The project is a collaboration between Bath, Sheffield and Cambridge, so I travel to those for meetings.
+This work is part of CLEAR project: a collaboration between Sheffield, Bath and Cambridge.
 
 ## Before the PhD
 
-I did my BS in Chemical Engineering at the University of Wah, then an MS in Process Systems Engineering at NUST, where I worked with the PROSERG lab on energy and exergy analysis and process simulation of refineries. That work turned into about ten papers.
+I did my BS in Chemical Engineering, then an MS in Process Systems Engineering.
 
-After that I spent some time at Attock Refinery in technical services, working on equipment design, retrofits, plant monitoring, catalyst management and troubleshooting. It's a very different job from research, and I'm glad I did it.
+After that I worked at Attock Refinery, on a project to upgrade the refinery to produce cleaner fuels. I managed the engineering side of it, and also did equipment design, retrofits and troubleshooting. It's a very different job from research, and I'm glad I did it.
 
 ## Tools
 
-Mostly Python now. I've also used MATLAB, LaTeX, and Aspen HYSYS and Plus.
+Mostly Excel/Python now. I've also used MATLAB, LaTeX, and Aspen HYSYS and Plus.
 
 ## Outside work
 
