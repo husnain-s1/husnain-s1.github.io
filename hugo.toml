@@ -28,11 +28,22 @@ theme = "PaperMod"
     url = "/about/"
     weight = 10
   [[menu.main]]
+    name = "Research"
+    url = "/research/"
+    weight = 15
+  [[menu.main]]
     name = "Publications"
     url = "/publications/"
     weight = 20
-
   [[menu.main]]
     name = "Teaching"
     url = "/teaching/"
     weight = 25
+  [[menu.main]]
+    name = "News"
+    url = "/news/"
+    weight = 30
+  [[menu.main]]
+    name = "Blog"
+    url = "/posts/"
+    weight = 35

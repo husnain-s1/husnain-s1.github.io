@@ -23,6 +23,6 @@ Mostly Excel/Python now. I've also used MATLAB, LaTeX, and Aspen HYSYS and Plus.
 
 ## Outside work
 
-I walk a lot around Bath (the canal path and the Skyline are favourites), and I game more than I probably should.
+I walk a lot around Bath (the canal path and the Skyline are favourites), and I watch films and game more than I probably should. 
 
 **Contact:** hss83@bath.ac.uk

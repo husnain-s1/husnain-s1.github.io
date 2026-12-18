@@ -14,7 +14,16 @@
       <guid>http://localhost:1313/about/</guid>
       <description>&lt;p&gt;I&amp;rsquo;m a PhD student in Chemical Engineering at the University of Bath, supervised by Dr Alfred Hill and Dr Rick Lupton. I&amp;rsquo;m from Pakistan and moved to Bath in 2026 to start the PhD.&lt;/p&gt;
 &lt;h2 id=&#34;what-i-work-on&#34;&gt;What I work on&lt;/h2&gt;
-&lt;p&gt;A big share of the chemical industry&amp;rsquo;s CO₂ comes from making a handful of basic chemicals, ethylene being the main one. My project is about how to cut that. I build process models of low-carbon production routes, especially ones that only exist at pilot or lab scale, and feed them into industry-wide material flow and life cycle assessments. The point is to estimate what a technology would do for the whole sector before anyone has built it at scale.&lt;/p&gt;</description>
+&lt;p&gt;A big share of the chemical industry&amp;rsquo;s CO₂ comes from making a handful of basic chemicals. My project is about how to cut that. I build process models of low-carbon production routes, especially ones that only exist at pilot or lab scale, and feed them into industry-wide material flow and life cycle assessments. The point is to estimate what a technology would do for the whole sector before anyone has built it at scale.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>News</title>
+      <link>http://localhost:1313/news/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/</guid>
+      <description>&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2026:&lt;/strong&gt; started my PhD at the University of Bath.&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Publications</title>
@@ -29,6 +38,20 @@
 &lt;p&gt;&lt;strong&gt;2024&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Research</title>
+      <link>http://localhost:1313/research/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/research/</guid>
+      <description>&lt;h2 id=&#34;decarbonising-ethylene&#34;&gt;decarbonising ethylene&lt;/h2&gt;
+&lt;p&gt;Modelling low-carbon routes to ethylene, focusing on low TRL.&lt;/p&gt;
+&lt;h2 id=&#34;material-flows-and-emissions&#34;&gt;material flows and emissions&lt;/h2&gt;
+&lt;p&gt;Connecting process models to material flow analysis.&lt;/p&gt;
+&lt;h2 id=&#34;crude-to-chemicals-and-refineries-of-the-future&#34;&gt;crude to chemicals and refineries of the future&lt;/h2&gt;
+&lt;p&gt;Rethinking the refinery as a chemicals plant: what a refinery could look like if more of each barrel of crude became chemicals, and how that changes its emissions.&lt;/p&gt;
+&lt;h2 id=&#34;machine-learning-for-process-systems&#34;&gt;machine learning for process systems&lt;/h2&gt;
+&lt;p&gt;Surrogate and grey-box models for chemical industries.&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Teaching</title>
       <link>http://localhost:1313/teaching/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -40,7 +63,8 @@
 &lt;li&gt;&lt;strong&gt;Year 2: TSC, Green Hydrogen Production lab.&lt;/strong&gt; Students work through a simulation of an industrial plant, built around green hydrogen production, and see how a whole process behaves when conditions change.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Year 1: Assembly Station lab.&lt;/strong&gt; A hands-on introduction to industrial piping. Students work with the physical components of a plant, all laid out on a single rig.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;I help students through the sessions, then mark their lab reports and give feedback on each one.&lt;/p&gt;</description>
+&lt;h2 id=&#34;pathway-to-bath-chemical-engineering-tutor&#34;&gt;Pathway to Bath, chemical engineering tutor&lt;/h2&gt;
+&lt;p&gt;Pathway to Bath is a free online programme run by the University of Bath for Year 12 students from backgrounds that are under-represented in higher education. It exists because talented students from these backgrounds are less likely to end up at a leading university, and ability isn&amp;rsquo;t the reason.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

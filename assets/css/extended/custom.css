@@ -21,3 +21,37 @@ h1, h2, h3 { font-weight: 600; }
   object-position: center top;
   border-radius: 50%;
 }
+
+/* pull the homepage sections up under the intro */
+.profile { min-height: 0; padding: 2rem 0 1rem; }
+
+.footer .home-content {
+  text-align: left;
+  font-size: 14px;
+  color: var(--content);
+  margin-top: 1rem;
+}
+.footer .home-content h2 { margin-top: 2rem; }
+.footer .home-content ul { padding-left: 1.2rem; }
+
+/* one accent colour, used consistently */
+:root {
+  --accent: #2bbc8a;       /* menu, decoration */
+  --accent-text: #178a62;  /* links, easier to read */
+}
+
+/* thin accent line at the top of every page */
+body { border-top: 4px solid var(--accent); }
+
+/* menu */
+.logo a, .nav a { color: var(--accent); }
+.nav a:hover, .logo a:hover { opacity: 0.7; }
+.nav a.active { border-bottom: 2px solid var(--accent); }
+
+/* links inside pages */
+.post-content a { color: var(--accent-text); box-shadow: 0 1px 0 var(--accent-text); }
+
+/* small touches that tie it together */
+li::marker { color: var(--accent); }
+.profile_inner img { border: 3px solid var(--accent); }
+h2 { color: var(--accent-text); }
